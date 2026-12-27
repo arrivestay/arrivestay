@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yourusername.github.io/arrivestay/sitemap.xml
+Sitemap: https://arrivestay.github.io/arrivestay/sitemap.xml
